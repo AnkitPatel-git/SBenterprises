@@ -1,0 +1,15 @@
+---
+description: Keep this Next.js app a static export with no request-time server features
+alwaysApply: true
+---
+
+# Static export
+
+This site uses `output: "export"`. Every page must be fully generated at build time.
+
+- Keep `trailingSlash: true` and `images.unoptimized: true`
+- Do not enable `cacheComponents` or `partialPrefetching`
+- Do not add Server Actions, cookies, headers, middleware/proxy, redirects, rewrites, ISR, or draft mode
+- Dynamic routes must export `generateStaticParams()` and set `dynamicParams = false`
+- Production is the `out/` folder. Do not use `next start`
+- Read APIs from `node_modules/next/dist/docs/` before writing Next.js code

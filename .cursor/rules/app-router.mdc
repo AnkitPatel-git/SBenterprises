@@ -1,0 +1,13 @@
+---
+description: App Router conventions for pages, layouts, and client boundaries
+globs: app/**/*.{ts,tsx},components/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# App Router
+
+- Default to Server Components. Add `"use client"` only for state, effects, or browser APIs.
+- Await `params` and `searchParams`. They are Promises.
+- Use `next/link` for internal routes and `next/image` with width and height.
+- Export unique `metadata` on every page.
+- Keep interactive islands small so most of the page stays static HTML.
